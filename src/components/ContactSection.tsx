@@ -10,12 +10,11 @@ export default function ContactSection() {
       className="relative bg-[#0C0C0C] px-6 md:px-10 pt-24 sm:pt-28 md:pt-36 pb-10 overflow-hidden"
     >
       <div
-        className="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-0 z-0"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0"
         style={{
-          width: '90vw',
           height: 500,
           background:
-            'radial-gradient(circle at bottom, rgba(47,123,255,0.16) 0%, rgba(12,12,12,0) 65%)',
+            'radial-gradient(140% 90% at 50% 100%, rgba(47,123,255,0.16) 0%, rgba(47,123,255,0.05) 42%, rgba(12,12,12,0) 78%)',
         }}
       />
 
