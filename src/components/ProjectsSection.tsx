@@ -133,13 +133,13 @@ function ProjectCard({ project, index, total, progress }: CardProps) {
           </span>
         </div>
 
-        {/* imagem completa (sem cortar o print) */}
-        <div className="relative overflow-hidden">
+        {/* área de altura fixa: cards iguais; imagens mais largas sobram espaço embaixo (sem cortar) */}
+        <div className="relative aspect-[5/3] overflow-hidden">
           <img
             src={project.image}
             alt={project.name}
             loading="lazy"
-            className="block w-full h-auto transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
+            className="absolute inset-0 h-full w-full object-contain object-top transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
           />
         </div>
       </motion.div>
