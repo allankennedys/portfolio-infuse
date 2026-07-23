@@ -50,14 +50,29 @@ export default function ContactSection() {
         </motion.a>
       </div>
 
-      <div className="relative z-10 mt-20 sm:mt-24 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 pt-8">
-        <div className="flex items-center gap-2">
-          <img src="/logo-infuse.svg" alt="Infuse" className="h-7 w-auto" />
+      <div className="relative z-10 mt-20 sm:mt-24 flex flex-col sm:flex-row items-center justify-between gap-5 border-t border-white/10 pt-8">
+        <a
+          href="https://infusesoftware.com"
+          target="_blank"
+          rel="noopener"
+          className="flex items-center gap-2 transition-opacity duration-200 hover:opacity-70"
+        >
+          <img src="/logo-infuse.svg" alt="Infuse Software" className="h-7 w-auto" />
           <span className="text-[#D7E2EA] font-semibold uppercase tracking-widest text-sm">
             Infuse
           </span>
-        </div>
-        <p className="text-[#D7E2EA]/50 text-xs uppercase tracking-widest">
+        </a>
+
+        <a
+          href="https://infusesoftware.com"
+          target="_blank"
+          rel="noopener"
+          className="inline-flex items-center gap-1.5 text-[#D7E2EA] text-sm tracking-wide transition-colors duration-200 hover:text-[#2F7BFF]"
+        >
+          Visite nosso site principal <ArrowUpRight className="w-4 h-4" />
+        </a>
+
+        <p className="text-[#D7E2EA]/50 text-xs uppercase tracking-widest text-center">
           © {new Date().getFullYear()} Infuse — Studio de Tecnologia
         </p>
       </div>
