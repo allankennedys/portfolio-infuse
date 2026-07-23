@@ -3,7 +3,7 @@ import AnimatedText from './AnimatedText'
 import { ContactButton } from './Buttons'
 
 const ABOUT_TEXT =
-  'Somos um studio de tecnologia com foco em performance e design. Criamos sites ultrarrápidos, lojas virtuais e automações com inteligência artificial no WhatsApp. Trabalhamos com empresas que querem se destacar, vender mais e operar sem esforço manual. Vamos construir algo incrível juntos!'
+  'Somos uma empresa de tecnologia com foco em performance e design. Criamos sites ultrarrápidos, lojas virtuais e automações com inteligência artificial no WhatsApp. Trabalhamos com empresas que querem se destacar, vender mais e operar sem esforço manual. Vamos construir algo incrível juntos!'
 
 export default function AboutSection() {
   return (
